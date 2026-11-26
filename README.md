@@ -16,7 +16,7 @@ I'm an **Integrated MCA student** at **IPS Academy, Indore**, passionate about w
 
 Currently, I'm learning Full Stack Web Development through **Apna College Delta 6.0** and strengthening my programming skills.
 
-I have completed a **3-month Frontend Development Internship at SoftSpectrum** and am now focusing on building real-world applications.
+I have completed a **3-month Frontend Development Internship at SoftSpectrum**, where I gained experience in frontend development and building web applications.
 
 My current learning journey includes:
 
@@ -46,7 +46,7 @@ My current learning journey includes:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Backend Development
+### Backend Development (Learning)
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
@@ -79,18 +79,24 @@ My current learning journey includes:
 
 <div align="center">
 
-[![Dev's Bakery](https://github-readme-stats.vercel.app/api/pin/?username=Vashu102004&repo=devs-bakery&theme=radical&hide_border=true)](https://github.com/Vashu102004/devs-bakery)
+### 🌐 Soft Spectrum Web Project
+
+<a href="http://softspectrum.net/" target="_blank">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Website-F97316?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/Vashu102004/soft-spectrum-web" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
-### Dev's Bakery
+**Soft Spectrum Web** – A Frontend Development Project.
 
-A premium artisanal bakery website.
-
-- ⚛️ React 19 + Vite
-- 🎨 Tailwind CSS
-- 🛒 Shopping Cart System
-- 📦 Product Management
+- 💻 Frontend Web Development
+- 🎨 Website UI and Design
+- 📱 Responsive Web Development
+- 🚀 Project Source Code Available on GitHub
 
 ---
 
@@ -103,6 +109,7 @@ A premium artisanal bakery website.
 - REST APIs
 - Git & GitHub
 - Data Structures & Algorithms
+- Exploring Agentic AI
 
 ---
 
@@ -110,9 +117,13 @@ A premium artisanal bakery website.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vashu102004)
+<a href="https://github.com/Vashu102004">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasu-patel-745a37256/)
+<a href="https://www.linkedin.com/in/vasu-patel-745a37256/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
