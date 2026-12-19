@@ -1,7 +1,7 @@
 <h1 align="center">Vashu Patel</h1>
 
 <h3 align="center">
-  Full Stack Developer | MERN Stack | AI Enthusiast
+Aspiring Full Stack Developer | MERN Stack | AI Enthusiast
 </h3>
 
 <p align="center">
